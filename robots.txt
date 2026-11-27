@@ -1,0 +1,5 @@
+# daniel-oesterreich.de – alle Suchmaschinen und KI-Dienste sind willkommen
+User-agent: *
+Allow: /
+
+Sitemap: https://daniel-oesterreich.de/sitemap.xml
