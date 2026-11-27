@@ -4,12 +4,12 @@
    ========================================================= */
 
 /* Schriften lokal eingebunden (DSGVO): Cormorant Garamond & Lato, SIL Open Font License */
-@font-face { font-family: "Cormorant Garamond"; font-weight: 300; font-display: swap; src: url("../fonts/cormorant-garamond-300.woff") format("woff"); }
-@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-display: swap; src: url("../fonts/cormorant-garamond-400.woff") format("woff"); }
-@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-display: swap; src: url("../fonts/cormorant-garamond-600.woff") format("woff"); }
-@font-face { font-family: "Lato"; font-weight: 300; font-display: swap; src: url("../fonts/lato-300.woff") format("woff"); }
-@font-face { font-family: "Lato"; font-weight: 400; font-display: swap; src: url("../fonts/lato-400.woff") format("woff"); }
-@font-face { font-family: "Lato"; font-weight: 700; font-display: swap; src: url("../fonts/lato-700.woff") format("woff"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 300; font-display: swap; src: url("cormorant-garamond-300.woff") format("woff"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-display: swap; src: url("cormorant-garamond-400.woff") format("woff"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-display: swap; src: url("cormorant-garamond-600.woff") format("woff"); }
+@font-face { font-family: "Lato"; font-weight: 300; font-display: swap; src: url("lato-300.woff") format("woff"); }
+@font-face { font-family: "Lato"; font-weight: 400; font-display: swap; src: url("lato-400.woff") format("woff"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-display: swap; src: url("lato-700.woff") format("woff"); }
 
 :root {
   --waldgruen: #2C4A35;
