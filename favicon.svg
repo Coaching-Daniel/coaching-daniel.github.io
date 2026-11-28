@@ -1,31 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
 <g transform="translate(114.0,179.1) scale(2.325)" stroke-linejoin="miter" stroke-miterlimit="4">
-<polyline points="0,90 28,38 52,56 80,18 108,50 132,32 160,90" fill="none" stroke="#7AAF8A" stroke-opacity="0.3" stroke-width="1.0"/>
-<polyline points="0,90 22,52 48,28 80,46 112,22 138,44 160,90" fill="none" stroke="#A8CDB5" stroke-opacity="0.4" stroke-width="1.1"/>
-<polygon points="0,90 18,66 38,44 62,62 80,36 98,58 122,40 144,60 160,50 160,90" fill="#F5F0E8" fill-opacity="0.06"/>
-<rect x="18.5" y="76" width="2.5" height="8" fill="#C8D8C0" fill-opacity="0.5"/>
-<polygon points="19.75,54 13.0,68 26.5,68" fill="#C8D8C0" fill-opacity="0.55"/>
-<polygon points="19.75,60 12.0,72 27.5,72" fill="#C8D8C0" fill-opacity="0.65"/>
-<polygon points="19.75,66 11.0,78 28.5,78" fill="#C8D8C0" fill-opacity="0.72"/>
-<rect x="46.5" y="74" width="3.0" height="10" fill="#C8D8C0" fill-opacity="0.5"/>
-<polygon points="48.0,50 40.0,66 56.0,66" fill="#C8D8C0" fill-opacity="0.6"/>
-<polygon points="48.0,57 39.0,70 57.0,70" fill="#C8D8C0" fill-opacity="0.7"/>
-<polygon points="48.0,64 38.0,76 58.0,76" fill="#C8D8C0" fill-opacity="0.78"/>
-<rect x="73.5" y="72" width="3.5" height="12" fill="#C8D8C0" fill-opacity="0.55"/>
-<polygon points="75.25,44 65.0,63 85.5,63" fill="#C8D8C0" fill-opacity="0.65"/>
-<polygon points="75.25,52 64.0,68 86.5,68" fill="#C8D8C0" fill-opacity="0.75"/>
-<polygon points="75.25,61 63.0,75 87.5,75" fill="#C8D8C0" fill-opacity="0.82"/>
-<rect x="102.5" y="74" width="3.0" height="10" fill="#C8D8C0" fill-opacity="0.5"/>
-<polygon points="104.0,52 96.0,67 112.0,67" fill="#C8D8C0" fill-opacity="0.6"/>
-<polygon points="104.0,59 95.0,71 113.0,71" fill="#C8D8C0" fill-opacity="0.7"/>
-<polygon points="104.0,66 94.0,76 114.0,76" fill="#C8D8C0" fill-opacity="0.78"/>
-<rect x="131.5" y="76" width="2.5" height="8" fill="#C8D8C0" fill-opacity="0.5"/>
-<polygon points="132.75,56 126.0,70 139.5,70" fill="#C8D8C0" fill-opacity="0.55"/>
-<polygon points="132.75,62 125.0,74 140.5,74" fill="#C8D8C0" fill-opacity="0.65"/>
-<polygon points="132.75,68 124.0,80 141.5,80" fill="#C8D8C0" fill-opacity="0.72"/>
-<circle cx="80" cy="18" r="9" fill="#C8A96E" fill-opacity="0.18"/>
-<circle cx="80" cy="18" r="5" fill="#C8A96E" fill-opacity="0.95"/>
-<polyline points="0,90 18,66 38,44 62,62 80,36 98,58 122,40 144,60 160,50" fill="none" stroke="#F5F0E8" stroke-opacity="0.75" stroke-width="1.6"/>
-<line x1="0" y1="88" x2="160" y2="88" stroke="#F5F0E8" stroke-opacity="0.15" stroke-width="0.7"/>
+<defs><mask id="treesBildzeichen_hell_transparent" maskUnits="userSpaceOnUse" x="-10" y="-10" width="180" height="110"><rect x="-10" y="-10" width="180" height="110" fill="#fff"/><polygon points="23,57 16.08,69.83 29.92,69.83" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="23,62.4 15.41,73.2 30.59,73.2" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="23,68.47 14.73,77.92 31.27,77.92" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><rect x="21.82" y="75.9" width="2.36" height="8.1" fill="#000" stroke="#000" stroke-width="2.4"/><polygon points="51,52.75 42.99,67.59 59.01,67.59" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="51,59 42.21,71.5 59.79,71.5" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="51,66.03 41.43,76.97 60.57,76.97" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><rect x="49.63" y="74.62" width="2.73" height="9.38" fill="#000" stroke="#000" stroke-width="2.4"/><polygon points="80,42 69.24,61.95 90.76,61.95" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="80,50.4 68.19,67.2 91.81,67.2" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="80,59.85 67.14,74.55 92.86,74.55" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><rect x="78.16" y="71.4" width="3.68" height="12.6" fill="#000" stroke="#000" stroke-width="2.4"/><polygon points="109,53 101.06,67.72 116.94,67.72" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="109,59.2 100.28,71.6 117.72,71.6" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="109,66.17 99.51,77.03 118.49,77.03" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><rect x="107.64" y="74.7" width="2.71" height="9.3" fill="#000" stroke="#000" stroke-width="2.4"/><polygon points="137,57 130.08,69.83 143.92,69.83" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="137,62.4 129.41,73.2 144.59,73.2" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><polygon points="137,68.47 128.73,77.92 145.27,77.92" fill="#000" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/><rect x="135.82" y="75.9" width="2.36" height="8.1" fill="#000" stroke="#000" stroke-width="2.4"/></mask></defs>
+<g mask="url(#treesBildzeichen_hell_transparent)">
+<polyline points="0,90 28,38 52,56 80,18 108,50 132,32 160,90" fill="none" stroke="#4A7A5A" stroke-opacity="0.35" stroke-width="1.0"/>
+<polyline points="0,90 22,52 48,28 80,46 112,22 138,44 160,90" fill="none" stroke="#2C4A35" stroke-opacity="0.55" stroke-width="1.2"/>
+</g>
+<polygon points="0,90 16,58 39,40 62,56 80,32 99,53 122,38 146,57 160,48 160,90" fill="#2C4A35" fill-opacity="0.07"/>
+<rect x="21.82" y="75.9" width="2.36" height="8.1" fill="#7AAF8A" fill-opacity="0.55"/>
+<polygon points="23,57 16.08,69.83 29.92,69.83" fill="#7AAF8A" fill-opacity="0.65"/>
+<polygon points="23,62.4 15.41,73.2 30.59,73.2" fill="#7AAF8A" fill-opacity="0.75"/>
+<polygon points="23,68.47 14.73,77.92 31.27,77.92" fill="#7AAF8A" fill-opacity="0.8"/>
+<rect x="49.63" y="74.62" width="2.73" height="9.38" fill="#7AAF8A" fill-opacity="0.55"/>
+<polygon points="51,52.75 42.99,67.59 59.01,67.59" fill="#7AAF8A" fill-opacity="0.7"/>
+<polygon points="51,59 42.21,71.5 59.79,71.5" fill="#7AAF8A" fill-opacity="0.8"/>
+<polygon points="51,66.03 41.43,76.97 60.57,76.97" fill="#7AAF8A" fill-opacity="0.85"/>
+<rect x="78.16" y="71.4" width="3.68" height="12.6" fill="#7AAF8A" fill-opacity="0.6"/>
+<polygon points="80,42 69.24,61.95 90.76,61.95" fill="#7AAF8A" fill-opacity="0.75"/>
+<polygon points="80,50.4 68.19,67.2 91.81,67.2" fill="#7AAF8A" fill-opacity="0.85"/>
+<polygon points="80,59.85 67.14,74.55 92.86,74.55" fill="#7AAF8A" fill-opacity="0.9"/>
+<rect x="107.64" y="74.7" width="2.71" height="9.3" fill="#7AAF8A" fill-opacity="0.55"/>
+<polygon points="109,53 101.06,67.72 116.94,67.72" fill="#7AAF8A" fill-opacity="0.7"/>
+<polygon points="109,59.2 100.28,71.6 117.72,71.6" fill="#7AAF8A" fill-opacity="0.8"/>
+<polygon points="109,66.17 99.51,77.03 118.49,77.03" fill="#7AAF8A" fill-opacity="0.85"/>
+<rect x="135.82" y="75.9" width="2.36" height="8.1" fill="#7AAF8A" fill-opacity="0.5"/>
+<polygon points="137,57 130.08,69.83 143.92,69.83" fill="#7AAF8A" fill-opacity="0.65"/>
+<polygon points="137,62.4 129.41,73.2 144.59,73.2" fill="#7AAF8A" fill-opacity="0.75"/>
+<polygon points="137,68.47 128.73,77.92 145.27,77.92" fill="#7AAF8A" fill-opacity="0.8"/>
+<circle cx="80" cy="18" r="8" fill="#C8A96E" fill-opacity="0.15"/>
+<circle cx="80" cy="18" r="5" fill="#C8A96E" fill-opacity="0.9"/>
+<polyline points="0,90 16,58 39,40 62,56 80,32 99,53 122,38 146,57 160,48" fill="none" stroke="#2C4A35" stroke-opacity="0.9" stroke-width="1.6"/>
+<line x1="0" y1="88" x2="160" y2="88" stroke="#2C4A35" stroke-opacity="0.2" stroke-width="0.8"/>
 </g>
 </svg>
