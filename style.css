@@ -661,6 +661,7 @@ a.card-link .icon, a.card-link .meta { display: block; }
 .notfound { min-height: 55vh; display: flex; align-items: center; }
 .notfound-links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
 .jump { margin: -6px 0 26px; } .jump a { color: var(--moos); font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(74,122,90,.4); padding-bottom: 2px; } .jump a:hover { border-bottom-color: var(--moos); }
+.page h1 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; } @media (max-width: 560px) { .page h1 { font-size: 2.2rem; } }
 
 /* ===== Version B: mehrseitig ===== */
 .nav-links a.active { color: var(--creme); font-weight: 700; }
