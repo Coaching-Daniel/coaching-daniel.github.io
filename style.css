@@ -692,3 +692,6 @@ h1.h1-school { font-family: var(--serif); font-weight: 600; font-size: clamp(1.8
 .weg-highlight { font-family: var(--serif); font-weight: 600; font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.25; color: var(--waldgruen); padding-left: 22px; border-left: 4px solid var(--gold); margin: 1.4em 0 !important; }
 .weg-close { font-family: var(--serif); font-size: 1.45rem; line-height: 1.35; color: var(--waldgruen); margin-top: 1.6em !important; }
 .weg a { color: var(--waldgruen); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.weg-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 2em 0 2.2em; }
+.weg-photos .photo { margin: 0; aspect-ratio: 4 / 5; min-height: 0 !important; }
+@media (max-width: 560px) { .weg-photos { gap: 10px; } }
