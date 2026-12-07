@@ -681,3 +681,14 @@ h1.h1-school { font-family: var(--serif); font-weight: 600; font-size: clamp(1.8
 .teaser .more:hover { border-bottom-color: var(--moos); }
 .xlink { margin-top: 28px; text-align: center; }
 .xlink a { color: var(--waldgruen); font-weight: 700; }
+
+/* ===== Update 07.12.2026 ===== */
+/* Schulen im Blau/Gold-Design wie Teams (Gruppen & Teams = Nacht/Gold, Einzelcoaching = Grün/Creme) */
+.school-sec.school-blau { background: var(--nacht); color: rgba(245,240,232,.88); }
+.school-blau .school { background: transparent; border-radius: 0; padding: 0 0 40px; }
+/* Über mich: Mein Weg zum systemischen Coach */
+.weg { max-width: 760px; padding-bottom: 40px; }
+.weg p { margin: 0 0 1.1em; }
+.weg-highlight { font-family: var(--serif); font-weight: 600; font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.25; color: var(--waldgruen); padding-left: 22px; border-left: 4px solid var(--gold); margin: 1.4em 0 !important; }
+.weg-close { font-family: var(--serif); font-size: 1.45rem; line-height: 1.35; color: var(--waldgruen); margin-top: 1.6em !important; }
+.weg a { color: var(--waldgruen); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
