@@ -34,7 +34,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--sans);
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.125rem;
   line-height: 1.7;
   color: var(--anthrazit);
@@ -696,3 +696,24 @@ h1.h1-school { font-family: var(--serif); font-weight: 600; font-size: clamp(1.8
 .weg-photos .photo { margin: 0; aspect-ratio: 4 / 5; min-height: 0 !important; }
 @media (max-width: 560px) { .weg-photos { gap: 10px; } }
 .weg strong { color: var(--waldgruen); font-weight: 700; }
+
+/* ===== Update 09.12.2026 ===== */
+/* Erstgespräch: Auswahl des Kontaktwegs (kontakt.js) */
+dialog.kw { font-weight: 400; border: 0; padding: 40px 36px 30px; width: min(460px, calc(100% - 32px)); border-radius: var(--radius); background: var(--creme); color: var(--anthrazit); box-shadow: 0 24px 60px rgba(26,39,48,.28); }
+dialog.kw::backdrop { background: rgba(26,39,48,.55); }
+.kw .eyebrow { display: block; margin-bottom: 6px; }
+.kw h2 { font-size: clamp(1.8rem, 3vw, 2.2rem); margin: 0 0 .35em; }
+.kw-sub { font-size: 1rem; margin-bottom: 22px; }
+.kw-close { position: absolute; top: 10px; right: 14px; background: none; border: 0; font-size: 1.9rem; line-height: 1; color: var(--waldgruen); cursor: pointer; padding: 6px 8px; }
+.kw-opt { display: flex; gap: 16px; align-items: flex-start; background: #fff; border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px; text-decoration: none; color: var(--anthrazit); transition: transform .15s, box-shadow .2s; }
+a.kw-opt:hover, a.kw-opt:focus-visible { transform: translateY(-1px); box-shadow: 0 10px 26px rgba(44,74,53,.12); outline: none; }
+.kw-opt svg { flex: 0 0 26px; width: 26px; height: 26px; margin-top: 2px; fill: none; stroke: var(--waldgruen); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.kw-opt strong { display: block; font-size: 1.02rem; }
+.kw-opt em { display: block; font-style: normal; font-size: .95rem; }
+.kw-addr { overflow-wrap: anywhere; }
+.kw-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-top: 10px; }
+.kw-copy { font-family: var(--sans); font-weight: 700; font-size: .82rem; letter-spacing: .03em; background: var(--waldgruen); color: var(--creme); border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.kw-copy:hover { background: var(--moos); }
+.kw-actions a { font-size: .9rem; color: var(--waldgruen); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.kw-note { font-size: .92rem; margin: 14px 0 0; text-align: center; }
+@media (max-width: 560px) { dialog.kw { padding: 34px 20px 22px; } .kw-opt { padding: 14px 16px; gap: 12px; } .kw-addr { font-size: .88rem !important; } }
