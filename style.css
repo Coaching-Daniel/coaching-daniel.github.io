@@ -717,3 +717,8 @@ a.kw-opt:hover, a.kw-opt:focus-visible { transform: translateY(-1px); box-shadow
 .kw-actions a { font-size: .9rem; color: var(--waldgruen); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
 .kw-note { font-size: .92rem; margin: 14px 0 0; text-align: center; }
 @media (max-width: 560px) { dialog.kw { padding: 34px 20px 22px; } .kw-opt { padding: 14px 16px; gap: 12px; } .kw-addr { font-size: .88rem !important; } }
+
+
+/* ===== Unterstreichung für Sätze im Fokus (Gold) =====
+   Flamingo wird auf der Website nicht verwendet, nur auf Social Media. */
+.u-gold { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: .25em; text-decoration-skip-ink: auto; }
