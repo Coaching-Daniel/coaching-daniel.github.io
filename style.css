@@ -722,3 +722,16 @@ a.kw-opt:hover, a.kw-opt:focus-visible { transform: translateY(-1px); box-shadow
 /* ===== Unterstreichung für Sätze im Fokus (Gold) =====
    Flamingo wird auf der Website nicht verwendet, nur auf Social Media. */
 .u-gold { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: .25em; text-decoration-skip-ink: auto; }
+
+/* Startseite: Einstieg mit Preis und Orten (13.12.2026) */
+.einstieg { padding: 80px 0; }
+.einstieg-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; }
+.einstieg-card { box-shadow: 0 14px 36px rgba(44,74,53,.08); padding: 34px 32px; }
+.einstieg-card h2 { font-size: clamp(1.9rem, 3vw, 2.4rem); margin: 0 0 12px; }
+.einstieg-card .price { font-size: 2rem; margin: 0 0 14px; padding-top: 14px; }
+.einstieg-text p { font-size: 1.08rem; }
+.einstieg-text p:last-child { margin-bottom: 0; }
+@media (max-width: 960px) { .einstieg { padding: 64px 0; } .einstieg-grid { grid-template-columns: 1fr; gap: 36px; } }
+.small-note a { color: var(--waldgruen); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .2em; }
+.fw-org { margin: 18px 0 0; font-size: .95rem; color: var(--anthrazit); }
+.fw-org a { color: #2B3F6B; font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .2em; }
