@@ -240,6 +240,8 @@ p  { margin: 0 0 1em; }
 .quals { list-style: none; padding: 20px 0 0; margin: 8px 0 0; border-top: 1px solid rgba(44,74,53,.18); }
 .quals li { position: relative; padding-left: 26px; margin-bottom: 8px; font-weight: 400; color: var(--waldgruen); font-size: 1.02rem; }
 .quals li::before { content: ""; position: absolute; left: 0; top: .5em; width: 12px; height: 12px; background: var(--hellmoos); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.quals a { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.quals a:hover, .quals a:focus-visible { color: var(--moos); }
 .fine { margin-top: 24px; font-size: .9rem; color: var(--moos); font-weight: 400; }
 .fine-dark { font-size: .95rem; margin: 0; }
 .contact .contact-note { font-size: .95rem; color: rgba(245,240,232,.75); max-width: 30em; }
@@ -735,3 +737,71 @@ a.kw-opt:hover, a.kw-opt:focus-visible { transform: translateY(-1px); box-shadow
 .small-note a { color: var(--waldgruen); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .2em; }
 .fw-org { margin: 18px 0 0; font-size: .95rem; color: var(--anthrazit); }
 .fw-org a { color: #2B3F6B; font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .2em; }
+
+
+/* ===== Stimmen-Slider (Startseite) ===== */
+.stimme { padding: 88px 0; }
+.stimme-head { text-align: center; margin-bottom: 8px; }
+.stimmen { max-width: 800px; margin: 0 auto; }
+.stimmen-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 20px 0 30px; outline: none; }
+.stimmen-track::-webkit-scrollbar { display: none; }
+.stimmen-track:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: var(--radius); }
+.stimme-card { flex: 0 0 100%; scroll-snap-align: center; margin: 0; padding: 0 20px; display: flex; }
+.stimme-card { flex-direction: column; align-items: center; text-align: center; }
+.stimmen .stimme-card { background: none; box-shadow: none; }
+.stimmen .stimme-card { position: relative; }
+.stimmen .stimme-card > blockquote, .stimmen .stimme-card > figcaption, .stimmen .stimme-card > .stimme-foto { position: relative; z-index: 1; }
+.stimmen .stimme-card::after { content: ""; position: absolute; inset: 0 8px; background: #fff; border-radius: var(--radius); box-shadow: 0 8px 18px rgba(44,74,53,.07); z-index: 0; }
+.stimmen .stimme-card { padding: 44px 52px 36px; }
+.stimme-foto { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin: 0 auto 8px; border: 3px solid var(--creme); box-shadow: 0 0 0 1px var(--gold); flex-shrink: 0; }
+.stimme-initial { display: flex; align-items: center; justify-content: center; background: var(--waldgruen); color: var(--creme); font-family: var(--serif); font-size: 3rem; font-weight: 600; line-height: 1; }
+.stimme-card blockquote { margin: 16px 0 0; }
+.stimme-card blockquote p { font-family: var(--serif); font-size: clamp(1.2rem, 2.1vw, 1.45rem); line-height: 1.45; color: var(--waldgruen); margin: 0 0 .6em; }
+.stimme-card .stimme-lead { font-size: clamp(1.6rem, 3vw, 2rem); font-weight: 600; margin-bottom: .4em; }
+.stimme-card figcaption { margin-top: auto; padding-top: 16px; font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: var(--moos); font-weight: 700; }
+.stimme-card figcaption::before { content: ""; display: block; width: 48px; height: 2px; background: var(--gold); margin: 0 auto 16px; }
+.stimme-anonym svg { width: 48px; height: 48px; fill: var(--creme); stroke: var(--creme); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.stimmen-nav { display: flex; align-items: center; justify-content: center; gap: 18px; }
+.stimmen-btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold); background: transparent; color: var(--waldgruen); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s, color .2s; }
+.stimmen-btn:hover, .stimmen-btn:focus-visible { background: var(--gold); color: #fff; outline: none; }
+.stimmen-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.stimmen-dots { display: flex; gap: 10px; }
+.stimmen-dots button { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 1px solid var(--moos); background: transparent; cursor: pointer; }
+.stimmen-dots button[aria-current="true"] { background: var(--moos); }
+@media (max-width: 640px) {
+  .stimme { padding: 64px 0; }
+  .stimmen .stimme-card { padding: 36px 28px 30px; }
+  .stimmen .stimme-card::after { inset: 0 4px; }
+  .stimme-card blockquote p:not(.stimme-lead) { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) { .stimmen-track { scroll-behavior: auto; } }
+
+/* ===== Für Eltern (Studien- und Berufswahl) ===== */
+.eltern { padding: 88px 0; }
+.eltern-grid { display: grid; grid-template-columns: 1.25fr .9fr; gap: 48px; align-items: start; }
+.eltern-h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; margin: 32px 0 12px; }
+.eltern .quals { border-top: none; padding-top: 0; }
+.eltern-tipp { box-shadow: 0 10px 30px rgba(44,74,53,.08); padding: 34px 32px; display: flex; flex-direction: column; gap: 14px; }
+.eltern-tipp .meta { font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--moos); }
+.eltern-tipp h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; margin: 0; }
+.eltern-tipp .eltern-tipp-fine { font-size: .95rem; color: var(--anthrazit); }
+.eltern-tipp .btn { align-self: flex-start; margin-top: 6px; }
+.orient-cta .parents a { color: var(--waldgruen); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+@media (max-width: 900px) { .eltern-grid { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 640px) { .eltern { padding: 64px 0; } .eltern-tipp { padding: 28px 22px; } }
+
+/* ===== H1 mit Keyword-Zeile (Startseite) ===== */
+.hero h1 .eyebrow { display: block; line-height: 1.7; letter-spacing: .22em; }
+
+/* ===== Wegweiser: zweite Ebene „Für Organisationen“ ===== */
+.fw-orgs { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(26,39,48,.15); }
+.fw-orgs-label { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--nacht); margin-bottom: 10px; }
+.fw-paths-org { margin: 0; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
+.fw-paths-org span { min-width: 0; }
+.fw-paths-org li + li { margin-top: 0; }
+.fw-paths-org a { background: var(--nacht); border-color: var(--nacht); padding: 12px 14px; gap: 8px; }
+.fw-paths-org a:hover { border-color: var(--gold); }
+.fw-paths-org strong { color: var(--creme); font-size: 1rem; }
+.fw-paths-org em { color: rgba(245,240,232,.78); font-size: .85rem; line-height: 1.35; }
+.fw-paths-org .fw-arrow { stroke: var(--gold); width: 18px; height: 18px; }
+@media (max-width: 640px) { .fw-paths-org { grid-template-columns: minmax(0,1fr); } }

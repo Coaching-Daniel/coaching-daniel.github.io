@@ -8,6 +8,10 @@
 
   /* Je nach Button: Betreff (Anfang), Überschrift-Zeile, Einleitung, WhatsApp-Text */
   var TYPES = [
+    { key: 'Anfrage Wandercoaching', subject: 'Anfrage Wandercoaching – Studien- und Berufswahl',
+      eyebrow: 'Wandercoaching',
+      sub: 'Für die Studien- und Berufswahl. Such dir den Weg aus, der für dich am leichtesten ist.',
+      wa: 'Hallo Daniel, ich interessiere mich für das Wandercoaching zur Studien- und Berufswahl.' },
     { key: 'Anfrage Erstgespr', subject: 'Anfrage Erstgespräch – Coaching in der Natur',
       eyebrow: 'Kostenloses Erstgespräch',
       sub: '30 Minuten, telefonisch oder bei einem Spaziergang. Such dir den Weg aus, der für dich am leichtesten ist.',
